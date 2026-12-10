@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "683871982927",
+    "project_id": "dppa-c4cdc",
+    "storage_bucket": "dppa-c4cdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:683871982927:android:6d6efd53467bdf49bce13a",
+        "android_client_info": {
+          "package_name": "com.dppa.dppa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "683871982927-nmv6hse6mf12ag0m283f8ei6e44k3tso.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACDDZy4D5feoG1sHMdWw17kSCR2GT0rcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "683871982927-nmv6hse6mf12ag0m283f8ei6e44k3tso.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
