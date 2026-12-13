@@ -286,3 +286,4 @@ cd backend/inference_service && FACE_MODEL_PATH=models/mobilefacenet.tflite uvic
 cd frontend_flutter && flutter run
 ```
 # dppa-computer-vision
+#computer vision project
